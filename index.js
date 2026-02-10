@@ -6,7 +6,7 @@ const { getAIResponse } = require("./aiService");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const EMAIL = process.env.OFFICIAL_EMAIL || "vinit2321.be23@chitkara.edu.in";
+const EMAIL = process.env.OFFICIAL_EMAIL || "shiva2288.be23@chitkara.edu.in";
 
 app.use(cors());
 app.use(express.json());
